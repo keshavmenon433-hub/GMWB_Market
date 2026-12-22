@@ -1,3 +1,6 @@
 {
-    "yearly_return_rate": 0.0865885639565321
+    "source": "https://www.stern.nyu.edu/~adamodar/pc/datasets/histretSP.xls",
+    "yearly_return_rate": 0.0927151089005324,
+    "mu": 0.11033502506542306,
+    "sigma": 0.18772275389462328
 }

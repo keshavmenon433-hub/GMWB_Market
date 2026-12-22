@@ -1,33 +1,32 @@
 life_and_mortality:
-  life_table = "life_table.csv"
-  max_age = 100
-  necessary_age_of_survival = 65
+  life_table : "life_table.csv"
+  max_age : 100
 
 simulation:
-  num_paths = 100000
-  seed = 1
-  time_step_years = 1
-  model_type = "RW"
-  real_world_rate = 0.0865885639565321
-  market_volatility = 0.2
-  risk_free_rate = 0.05
+  num_paths : 100000
+  seed : 1
+  time_step_years : 1
+  model_type : "RW"
+  real_world_rate : 0.1103
+  market_volatility : 0.2
+  risk_free_rate : 0.05
   
 contract:
-  account_value = 100000
-  fund_management_fee = 0.025
-  benefit_base_fee = 0.003
-  benefit_base = 100000
-  starting_age = 50
-  withdrawl_start_age = 65
-  withdrawl_rate = 0.065
-  step_up_interval = 5
+  initial_account_value : 100000
+  fund_management_fee : 0.025
+  benefit_base_fee : 0.003
+  benefit_base : 100000
+  starting_age : 50
+  withdrawal_start_age : 65
+  withdrawal_rate : 0.065
+  step_up_interval : 5
 
 stats:
-  var_conf = 0.95
-  tvar_conf = 0.95
-  monte_carlo_conf = 0.95
-  save_visuals = True
-  results_directory = "results/"
+  var_conf : 0.95
+  tvar_conf : 0.95
+  monte_carlo_conf : 0.95
+  save_visuals : True
+  results_directory : "results/"
 
   
 
