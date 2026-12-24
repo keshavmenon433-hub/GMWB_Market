@@ -23,8 +23,8 @@ def choose_drift(model_type):
     raise ValueError("model_type must be 'RW' or 'RF'")
 
 def market_sim(model_type, sigma=None, Z=None):
-    vector = random_nums() if Z==None else Z
-    vol = config.simulation.market_volatility if sigma==None else sigma
+    vector = random_nums() if Z is None else Z
+    vol = config.simulation.market_volatility if sigma is None else sigma
     final_returns = years_returns(choose_drift(model_type), vol, vector)
     return final_returns
 
