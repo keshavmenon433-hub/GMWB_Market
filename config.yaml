@@ -6,9 +6,9 @@ simulation:
   num_paths : 100000
   seed : 1
   time_step_years : 1
-  model_type : "RW"
-  real_world_rate : 0.1103
-  market_volatility : 0.2
+  model_type : "RW" # Risk_free_model-"RF", Real_world_model-"RW"
+  real_world_rate : 0.1103 #real world avg log return(with drag) from sp500 data from Damodaran historical returns
+  market_volatility : 0.188 #real world volatility through std of Damodaran historical returns data
   risk_free_rate : 0.05
   
 contract:
@@ -19,7 +19,7 @@ contract:
   starting_age : 50
   withdrawal_start_age : 65
   withdrawal_rate : 0.065
-  step_up_interval : 5
+  step_up_interval : 10
 
 stats:
   var_conf : 0.95
