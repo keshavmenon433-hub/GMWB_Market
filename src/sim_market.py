@@ -9,7 +9,7 @@ def random_nums():
     num_paths = config.simulation.num_paths
     num_years = sim_years()
     seed = config.simulation.seed
-    randoms = np.random.default_rng(seed).standard_normal(num_paths, num_years)
+    randoms = np.random.default_rng(seed).standard_normal((num_paths, num_years))
     return randoms
 
 def years_returns(drift, sigma, Z):
@@ -20,10 +20,11 @@ def choose_drift(model_type):
         return config.simulation.real_world_rate
     elif model_type == "RF" :
         return config.simulation.risk_free_rate
-    print("Not a valid model")
+    raise ValueError("model_type must be 'RW' or 'RF'")
 
-def market_sim(model_type):
-    vector = random_nums()
-    final_returns = years_returns(choose_drift(model_type), config.simulation.market_volatility, vector)
+def market_sim(model_type, sigma=None, Z=None):
+    vector = random_nums() if Z==None else Z
+    vol = config.simulation.market_volatility if sigma==None else sigma
+    final_returns = years_returns(choose_drift(model_type), vol, vector)
     return final_returns
 
