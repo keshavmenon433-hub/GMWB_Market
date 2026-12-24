@@ -1,5 +1,5 @@
 life_and_mortality:
-  life_table : "life_table.csv"
+  life_table : "input_data/life_table.csv"
   max_age : 100
 
 simulation:
